@@ -41,6 +41,76 @@
   "sqldeveloper.telemetry.enabled": false,
 
   // ------------------------------------------------------------
+  // Oracle SQL syntax highlighting — IntelliJ Darcula
+  // ------------------------------------------------------------
+
+  // The Darcula theme lacks color rules for some Oracle SQL scopes.
+  // These overrides apply only to Oracle SQL when using Darcula.
+
+  "editor.tokenColorCustomizations": {
+    "[Darcula (IntelliJ)]": {
+      "textMateRules": [
+        {
+          "name": "Oracle SQL Keywords",
+          "scope": "source.oracle-sql keyword",
+          "settings": {
+            "foreground": "#CC7832"
+          }
+        },
+        {
+          "name": "Oracle SQL Functions",
+          "scope": "source.oracle-sql support.function",
+          "settings": {
+            "foreground": "#FFC66D"
+          }
+        },
+        {
+          "name": "Oracle SQL Strings",
+          "scope": "source.oracle-sql string",
+          "settings": {
+            "foreground": "#6A8759"
+          }
+        },
+        {
+          "name": "Oracle SQL Numbers",
+          "scope": "source.oracle-sql constant.numeric",
+          "settings": {
+            "foreground": "#6897BB"
+          }
+        },
+        {
+          "name": "Oracle SQL Comments",
+          "scope": "source.oracle-sql comment",
+          "settings": {
+            "foreground": "#808080",
+            "fontStyle": "italic"
+          }
+        },
+        {
+          "name": "Oracle SQL Data Types",
+          "scope": "source.oracle-sql storage.type",
+          "settings": {
+            "foreground": "#CC7832"
+          }
+        },
+        {
+          "name": "Oracle SQL Variables",
+          "scope": "source.oracle-sql variable",
+          "settings": {
+            "foreground": "#9876AA"
+          }
+        },
+        {
+          "name": "Oracle SQL Identifiers",
+          "scope": "source.oracle-sql entity.name",
+          "settings": {
+            "foreground": "#A9B7C6"
+          }
+        }
+      ]
+    }
+  },
+  // ------------------------------------------------------------
   // Telemetry
   // ------------------------------------------------------------
 
